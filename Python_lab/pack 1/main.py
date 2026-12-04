@@ -1,9 +1,8 @@
 from graphics.rectangle import *
-from graphics.circle import *
-from graphics.three_dgraphics.cuboid import *
-from graphics.three_dgraphics.sphere import *
-
+from graphics import circle
+import graphics.three_dgraphics.cuboid
+import graphics.three_dgraphics.sphere as sph
 rectangle(6, 3)
-circle(5)
-sphere(7)
-cuboid(6, 8, 9)
+circle.circle(5)
+graphics.three_dgraphics.cuboid.cuboid(6, 8, 9)
+sph.sphere(7)
