@@ -1,4 +1,4 @@
-'''  names=["anu","asha","ammu"]
+names=["anu","asha","ammu"]
 counts=0
 for name in names:
 	counts +=name.count("a")
@@ -10,7 +10,7 @@ ch =s[0]
 s=s.replace(ch,"$")
 s=ch+s[1:]
 print("string :",s)
-'''
+
 
 s1 = input("Enter a string: ")
 
