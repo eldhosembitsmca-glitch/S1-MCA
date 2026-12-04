@@ -1,11 +1,12 @@
 #longest a word in string
-str=input("enter a string").split()
-longest=str[0]
-for word in str:
-	if(len(word)>len(longest)):
-		longest=word
+words = input("Enter words: ").split()
+longest = words[0]
+for word in words:
+	if len(word) > len(longest):
+		longest = word
+print("Length of longest word:", len(longest))
 		
-print(longest)
+
 
 #up and down side pyramid
 lim=int(input("enter a limit :"))
