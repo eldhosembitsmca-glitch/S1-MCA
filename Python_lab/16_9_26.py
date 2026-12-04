@@ -35,7 +35,7 @@ b[0]=c
 
 str1 = ''.join(a)
 str2 = ''.join(b)
-print(str1+str2)
+print(str1 + " " + str2)
 
 
 
