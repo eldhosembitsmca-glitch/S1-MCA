@@ -2,10 +2,11 @@
 print(f"largest ={max} , smallest ={min}")
 #char count
 s = input("Enter a string: ")
-
+a = []
 for i in s:
-    if s.index(i) == s.index(i):
-        print(i, ":", s.count(i))
+	if i not in a:
+		print(i, ":", s.count(i))
+		a.append(i)
         
 #four digit perfect square
 start = int(input("Enter starting range: "))
